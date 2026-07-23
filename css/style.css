@@ -195,7 +195,7 @@ main { padding-top: var(--header-height); }
 section { padding: 88px 0; }
 
 @media (max-width: 640px) {
-  section { padding: 52px 0; }
+  section { padding: 44px 0; }
 }
 
 .eyebrow {
@@ -227,6 +227,8 @@ section { padding: 88px 0; }
 
 @media (max-width: 640px) {
   .intro { padding-top: 28px; padding-bottom: 24px; }
+  .intro h1 { font-size: 1.35rem; }
+  .intro-text { font-size: 0.92rem; }
 }
 
 /* --- Gallery sections --- */
@@ -243,7 +245,9 @@ section { padding: 88px 0; }
 .section-desc { color: var(--color-text-muted); }
 
 @media (max-width: 640px) {
-  .section-head { margin-bottom: 26px; }
+  .section-head { margin-bottom: 20px; }
+  .section-head h2 { font-size: 1.35rem; }
+  .section-desc { font-size: 0.92rem; }
 }
 
 /* Grille prévue pour accueillir les futures photos avant/après (jeu complet de 130 exemples). */
@@ -400,9 +404,9 @@ section { padding: 88px 0; }
 }
 
 @media (max-width: 520px) {
-  .gallery-grid { grid-template-columns: 1fr; gap: 22px; }
-  .gallery-thumb { aspect-ratio: 4 / 5; }
-  .thumb-indicator { font-size: 0.78rem; padding: 7px 14px; }
+  .gallery-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .gallery-thumb { aspect-ratio: 3 / 4; }
+  .thumb-indicator { font-size: 0.68rem; padding: 5px 10px; }
 }
 
 /* --- Contact --- */

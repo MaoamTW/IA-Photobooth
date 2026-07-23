@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Nom de l'entreprise — Photobooth avec transformations IA</title>
+<meta name="description" content="Photobooth avec transformations par intelligence artificielle : découvrez nos fonds, costumes et cadres générés par IA, et contactez-nous pour votre événement.">
+<meta name="theme-color" content="#3D3A55">
+
+<!-- ⚠️ À COMPLÉTER : remplacer par le nom de domaine réel une fois le site en ligne -->
+<link rel="canonical" href="https://www.exemple-a-completer.fr/">
+
+<!-- Favicon provisoire (même symbole que le logo du header).
+     À remplacer par le vrai logo de l'entreprise : voir assets/images/logo/ -->
+<link rel="icon" type="image/svg+xml" href="assets/images/logo/favicon.svg">
+
+<!-- Open Graph : aperçu du lien partagé (Messages, WhatsApp, Facebook, LinkedIn...) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nom de l'entreprise">
+<meta property="og:title" content="Nom de l'entreprise — Photobooth avec transformations IA">
+<meta property="og:description" content="Découvrez nos transformations IA (fonds, costumes, cadres) avant même votre événement, et contactez-nous en un clic.">
+<!-- ⚠️ À COMPLÉTER : remplacer par l'URL réelle du site une fois en ligne -->
+<meta property="og:url" content="https://www.exemple-a-completer.fr/">
+<!-- Image provisoire (1200x630) reprenant les couleurs du site — à remplacer par une vraie photo/visuel de l'entreprise -->
+<meta property="og:image" content="https://www.exemple-a-completer.fr/assets/images/og/og-image-placeholder.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="fr_FR">
+
+<!-- Twitter / X : reprend les mêmes informations qu'Open Graph -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nom de l'entreprise — Photobooth avec transformations IA">
+<meta name="twitter:description" content="Découvrez nos transformations IA (fonds, costumes, cadres) avant même votre événement, et contactez-nous en un clic.">
+<meta name="twitter:image" content="https://www.exemple-a-completer.fr/assets/images/og/og-image-placeholder.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header" id="site-header">
+  <div class="header-inner">
+    <a href="#top" class="brand">
+      <span class="brand-logo" id="brand-logo">
+        <!-- Emplacement logo : remplacer ce SVG par le logo définitif (ex. <img src="assets/images/logo/logo.svg" alt="Logo">) -->
+        <svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true">
+          <rect x="1" y="1" width="38" height="38" rx="10" fill="none" stroke="currentColor" stroke-width="2"/>
+          <circle cx="20" cy="17" r="6" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="M10 31c0-6 4.5-10 10-10s10 4 10 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="brand-name">Nom de l'entreprise</span>
+    </a>
+
+    <a href="#contact" class="btn btn-primary header-cta">Contact</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===================== INTRO ===================== -->
+  <section class="intro" id="intro">
+    <div class="container">
+      <p class="eyebrow">Catalogue des transformations IA</p>
+      <h1>Visualisez le résultat avant même la prise de vue</h1>
+      <p class="intro-text">
+        Trois univers de transformation par intelligence artificielle, en exemples réels.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION : IA GENERATIVE DE FOND ===================== -->
+  <section class="gallery-section" id="fond" aria-labelledby="fond-heading">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Catégorie 01</p>
+        <h2 id="fond-heading">IA générative de fond</h2>
+        <p class="section-desc">L'arrière-plan de la photo est entièrement réinventé : décors, lieux, ambiances imaginaires ou réalistes.</p>
+      </div>
+
+      <!-- Emplacement de la future galerie photo (avant/après) pour cette catégorie -->
+      <!-- Le contenu de cette galerie est généré automatiquement depuis js/transformations-data.js -->
+      <div class="gallery-grid" id="gallery-fond" data-category="fond"></div>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION : IA GENERATIVE DE COSTUME ===================== -->
+  <section class="gallery-section alt" id="costume" aria-labelledby="costume-heading">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Catégorie 02</p>
+        <h2 id="costume-heading">IA générative de costume</h2>
+        <p class="section-desc">La tenue de la personne photographiée est transformée pour incarner un style, une époque ou un personnage.</p>
+      </div>
+
+      <!-- Le contenu de cette galerie est généré automatiquement depuis js/transformations-data.js -->
+      <div class="gallery-grid" id="gallery-costume" data-category="costume"></div>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION : IA AVEC CADRE ===================== -->
+  <section class="gallery-section" id="cadre" aria-labelledby="cadre-heading">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Catégorie 03</p>
+        <h2 id="cadre-heading">IA avec cadre</h2>
+        <p class="section-desc">Un cadre ou un univers graphique vient entourer la photo pour lui donner une identité visuelle unique.</p>
+      </div>
+
+      <!-- Le contenu de cette galerie est généré automatiquement depuis js/transformations-data.js -->
+      <div class="gallery-grid" id="gallery-cadre" data-category="cadre"></div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="contact-section" id="contact" aria-labelledby="contact-heading">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Réservation</p>
+        <h2 id="contact-heading">Parlons de votre événement</h2>
+        <p class="section-desc">Quelques informations suffisent pour qu'on puisse revenir vers vous rapidement.</p>
+      </div>
+
+      <div class="contact-wrapper">
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="field-first-name">Prénom</label>
+              <input
+                type="text"
+                id="field-first-name"
+                name="firstName"
+                autocomplete="given-name"
+                required
+                aria-describedby="error-first-name">
+              <p class="field-error" id="error-first-name" role="alert"></p>
+            </div>
+
+            <div class="form-field">
+              <label for="field-last-name">Nom</label>
+              <input
+                type="text"
+                id="field-last-name"
+                name="lastName"
+                autocomplete="family-name"
+                required
+                aria-describedby="error-last-name">
+              <p class="field-error" id="error-last-name" role="alert"></p>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="field-phone">Numéro de téléphone</label>
+            <input
+              type="tel"
+              id="field-phone"
+              name="phone"
+              autocomplete="tel"
+              inputmode="tel"
+              placeholder="06 12 34 56 78"
+              required
+              aria-describedby="error-phone">
+            <p class="field-error" id="error-phone" role="alert"></p>
+          </div>
+
+          <div class="form-field">
+            <label for="field-email">Adresse e-mail</label>
+            <input
+              type="email"
+              id="field-email"
+              name="email"
+              autocomplete="email"
+              inputmode="email"
+              placeholder="vous@exemple.fr"
+              required
+              aria-describedby="error-email">
+            <p class="field-error" id="error-email" role="alert"></p>
+          </div>
+
+          <div class="form-field">
+            <label for="field-event-date">Date de l'événement</label>
+            <input
+              type="date"
+              id="field-event-date"
+              name="eventDate"
+              required
+              aria-describedby="error-event-date">
+            <p class="field-error" id="error-event-date" role="alert"></p>
+          </div>
+
+          <button type="submit" class="btn btn-primary form-submit">Envoyer ma demande</button>
+        </form>
+
+        <div class="contact-success" id="contact-success" tabindex="-1" hidden>
+          <p class="success-title">Votre application mail va s'ouvrir</p>
+          <p>Votre message a été préparé avec toutes vos informations. Il ne vous reste plus qu'à appuyer sur "Envoyer" dans votre application mail pour nous transmettre votre demande.</p>
+          <p class="success-fallback">L'application mail ne s'est pas ouverte ? <a href="#" id="contact-mailto-fallback">Cliquez ici pour l'ouvrir</a>.</p>
+          <button type="button" class="btn-text" id="contact-reset">Envoyer une nouvelle demande</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-col">
+      <p class="footer-title">Nom de l'entreprise</p>
+      <!-- Coordonnées à compléter -->
+      <address>
+        <p>Adresse à compléter</p>
+        <p><a href="tel:+33000000000">Téléphone à compléter</a></p>
+        <p><a href="mailto:contact@a-completer.fr">E-mail à compléter</a></p>
+      </address>
+    </div>
+
+    <div class="footer-col">
+      <p class="footer-title">Réseaux sociaux</p>
+      <ul class="social-list">
+        <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="#" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="#" target="_blank" rel="noopener">TikTok</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <p class="footer-title">Informations</p>
+      <ul class="legal-list">
+        <li><a href="#">Mentions légales</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="footer-bottom">© <span id="year"></span> Nom de l'entreprise. Tous droits réservés.</p>
+</footer>
+
+<script src="js/transformations-data.js"></script>
+<script src="js/gallery.js"></script>
+<script src="js/contact-form.js"></script>
+<script src="js/scroll-reveal.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
